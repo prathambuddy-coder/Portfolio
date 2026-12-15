@@ -1,0 +1,40 @@
+﻿/* Hallmark · macrostructure: Feature Stack · tone: editorial · anchor hue: blue */
+:root {
+  color-scheme: light;
+  --paper: oklch(98.1% 0.007 236);
+  --night: oklch(20% 0.045 255);
+  --ink: oklch(23% 0.057 255);
+  --soft: oklch(34% 0.048 253);
+  --muted: oklch(44% 0.037 248);
+  --ice: oklch(44% 0.144 252);
+  --bright: oklch(91% 0.036 239);
+  --glass: var(--paper);
+  --shade: oklch(22% 0.045 255 / 0.92);
+  --line: oklch(31% 0.065 250 / 0.18);
+  --border: oklch(38% 0.055 242 / 0.4);
+  --hover: oklch(47% 0.112 249 / 0.07);
+  --plate: oklch(92% 0.026 236);
+  --rule: var(--line);
+  --diagram-wash: oklch(61% 0.135 242 / 0.16);
+  --float: var(--paper);
+  --title: "Newsreader Variable", Georgia, serif;
+  --body: "Manrope Variable", sans-serif;
+  --display: "Space Grotesk Variable", sans-serif;
+  --mono: var(--display);
+  --edge: max(6vw, (100vw - 1440px) / 2);
+  --inset: max(7.6vw, (100vw - 1344px) / 2);
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-section: clamp(80px, 9vw, 144px);
+  --text-display: clamp(64px, min(8.95vw, 15.25svh), 146px);
+  --text-heading: clamp(44px, 5.4vw, 92px);
+  --ease: cubic-bezier(0.2, 0.75, 0.2, 1);
+  --ease-out: var(--ease);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+}

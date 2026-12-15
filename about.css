@@ -1,0 +1,270 @@
+@font-face {
+  font-family: "About Kanit";
+  src: url("/about/kanit-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "About Kanit";
+  src: url("/about/kanit-500.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "About Kanit";
+  src: url("/about/kanit-900.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+#about.creator-about {
+  --about-face: "About Kanit", var(--body);
+  --about-ink: #d7e2ea;
+  --about-link: #a3c7ff;
+  display: block;
+  padding: 0;
+  color: var(--about-ink);
+  background: #090e19;
+  scroll-margin-top: 64px;
+}
+#about .about-stage {
+  min-height: calc(100svh - 64px);
+  padding: 80px 32px;
+  position: relative;
+  overflow: clip;
+  display: grid;
+  place-items: center;
+}
+#about .about-intro {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  min-width: 0;
+}
+#about-title {
+  font: 900 clamp(48px, 11.2vw, 160px)/1 var(--about-face);
+  text-transform: uppercase;
+  letter-spacing: -0.014em;
+  margin: 0 0 clamp(30px, 4vw, 64px);
+}
+#about-title .scroll-reveal-piece {
+  color: #bccedc;
+  background: linear-gradient(180deg, #6c778b, #c5d8e8);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#about .about-intro p.scroll-reveal {
+  max-width: min(560px, 60vw);
+  margin: 0;
+  color: var(--about-ink);
+  font: 400 clamp(16px, 1.8vw, 21.6px)/1.56 var(--about-face);
+  text-wrap: balance;
+}
+#about .about-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 10px;
+  list-style: none;
+  margin: clamp(22px, 2.8vw, 34px) 0 0;
+  padding: 0;
+  max-width: min(640px, 68vw);
+}
+#about .about-highlights li {
+  padding: 6px 14px;
+  border-radius: 99px;
+  border: 1px solid #3c5482;
+  background: #101b32b8;
+  color: #cfe1f5;
+  font: 400 13px/1.35 var(--about-face);
+  letter-spacing: 0.01em;
+}
+#about .about-contact {
+  margin-top: clamp(28px, 3.8vw, 54px);
+  background: linear-gradient(
+    123deg,
+    #111d4b 7%,
+    #2355dc 37%,
+    #4434bf 72%,
+    #1771ac
+  );
+  color: white;
+  font: 500 16px/1.5 var(--about-face);
+  padding: 16px 48px;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  border-radius: 99px;
+  border: 2px solid #e9f2ff;
+  box-shadow:
+    0 0 0 2px #2756d5,
+    inset 4px 4px 12px #708dff66;
+  transition: filter 0.2s;
+}
+#about .about-contact:hover {
+  filter: brightness(1.18);
+}
+#about .about-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 22px;
+  font-size: 14px;
+}
+#about .about-links :is(a, button) {
+  color: #c4d3e6;
+  gap: 6px;
+}
+#about .about-links :is(a, button):hover {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#about .about-links [aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+#about :focus-visible {
+  outline-color: var(--about-link);
+  outline-offset: 6px;
+}
+#about .about-symbols {
+  position: absolute;
+  inset: 0;
+  max-width: 1900px;
+  margin: auto;
+  pointer-events: none;
+}
+#about .about-symbols span {
+  position: absolute;
+  width: clamp(100px, 16vw, 236px);
+  aspect-ratio: 1;
+  background-image: url("/about/symbols.png");
+  background-size: 200% 200%;
+  background-repeat: no-repeat;
+  transform: rotate(var(--spin, 0deg));
+}
+#about .satellite {
+  top: 5%;
+  left: 4%;
+  background-position: left top;
+}
+#about .headphones {
+  top: 4%;
+  right: 4%;
+  background-position: right top;
+  rotate: 14deg;
+}
+#about .controller {
+  bottom: 6%;
+  left: 9%;
+  background-position: left bottom;
+  rotate: -9deg;
+}
+#about .sensor {
+  bottom: 6%;
+  right: 9%;
+  background-position: right bottom;
+  rotate: 9deg;
+}
+#about-more .tools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6vw;
+  margin: 0 var(--inset);
+  border-top: 1px solid #384258;
+  padding: 64px 0 80px;
+}
+#about .about-toolkit h3 {
+  font: 500 38px/1 var(--about-face);
+  letter-spacing: -0.025em;
+}
+#about .about-toolkit dt,
+#about .skills {
+  color: var(--about-link);
+}
+#about .about-toolkit dd,
+#about .about-notes p {
+  color: var(--about-ink);
+  font-size: 16px;
+}
+#about .about-notes p {
+  max-width: 52ch;
+}
+#about .about-toolkit button:hover {
+  color: white;
+}
+@media (max-width: 1000px) {
+  #about .controller {
+    left: 3%;
+  }
+  #about .sensor {
+    right: 3%;
+  }
+  #about .about-intro p.scroll-reveal {
+    max-width: 58vw;
+  }
+}
+@media (max-width: 700px) {
+  #about.creator-about {
+    scroll-margin-top: 60px;
+  }
+  #about .about-stage {
+    padding: clamp(108px, 26vw, 150px) 20px;
+    min-height: calc(100svh - 60px);
+  }
+  #about .about-symbols span {
+    width: clamp(88px, 23vw, 130px);
+  }
+  #about .satellite,
+  #about .headphones {
+    top: 2%;
+  }
+  #about .controller,
+  #about .sensor {
+    bottom: 2%;
+  }
+  #about-title {
+    font-size: 13vw;
+    margin-bottom: 24px;
+  }
+  #about .about-intro p.scroll-reveal {
+    max-width: min(100%, 440px);
+    line-height: 1.5;
+  }
+  #about .about-highlights {
+    max-width: min(100%, 440px);
+    margin-top: 18px;
+    gap: 6px 8px;
+  }
+  #about .about-highlights li {
+    padding: 5px 11px;
+    font-size: 12px;
+  }
+  #about .about-contact {
+    font-size: 14px;
+    padding: 13px 34px;
+    margin-top: 26px;
+  }
+  #about .about-links {
+    margin-top: 14px;
+    gap: 16px;
+    font-size: 13px;
+  }
+  #about-more .tools {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding: 40px 0 64px;
+  }
+}
+@media (forced-colors: active) {
+  #about-title .scroll-reveal-piece {
+    -webkit-text-fill-color: currentColor;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #about .about-stage * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
