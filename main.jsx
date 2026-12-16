@@ -38,12 +38,12 @@ const projects = [
     url: "https://github.com/sushantzanwar/AquaSafe",
   },
   {
-    name: "ZEN",
+    name: "Relay",
     id: "zen",
     role: "Team lead",
     category: "Predictive maintenance",
     description:
-      "I led the team that built ZEN. It streams ESP32 sensor telemetry, calibrates a 60-sample healthy baseline, and flags abnormal motor vibration or temperature using Isolation Forest.",
+      "I led the team that built Relay. It streams ESP32 sensor telemetry, calibrates a 60-sample healthy baseline, and flags abnormal motor vibration or temperature using Isolation Forest.",
     stack: "Python · ESP32 · Isolation Forest · VON",
     url: "https://github.com/prathambuddy-coder/Machine_health_Monitoring_System_EDI",
   },
