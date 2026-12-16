@@ -15,7 +15,7 @@ const reveal = {
 };
 
 const introduction =
-  "I’m Pratham Wankhade, a second-year BTech AI & ML student at VIT Pune (9.48 CGPA) focused on building AI agents that plan tasks, use tools, and recover from errors.";
+  "I’m Pratham, a curious mind somewhere between AI, code, and video games. I enjoy turning ideas into working projects, exploring new possibilities, and getting lost in a good game.";
 
 const highlights = [
   "Top 10 · Hack on Track (24h)",
